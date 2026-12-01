@@ -8,6 +8,7 @@
   header-links: (
     base + "/": "Home",
     base + "/posts/": "Posts",
+    base + "/about/": "About",
   ),
   title: "Eden",
   lang: "ko",

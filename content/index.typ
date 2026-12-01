@@ -3,7 +3,8 @@
 
 = Eden
 
-논문을 읽고 그림·본문·코드를 나란히 놓고 정리하는 공부 노트.#footnote[글은 paper-review-blog 스킬로 쓰고, #link("https://github.com/vsheg/tufted")[tufted] 템플릿(Typst)으로 빌드한다.]
+논문 한 편을 그림·본문·공개 코드 셋으로 교차 확인하며 읽고 남기는 노트입니다.
+논문이 말하는 것과 코드가 실제로 하는 것이 어긋나는 지점을 찾으면 그대로 적어 둡니다.#footnote[읽을 논문과 확인할 지점은 제가 고르고, 코드 대조와 수치 검증도 직접 합니다. 초고 구성과 빌드에는 paper-review-blog 스킬과 #link("https://github.com/vsheg/tufted")[tufted] 템플릿(Typst)을 씁니다.]
 
 == 최근 글
 
