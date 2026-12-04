@@ -8,6 +8,7 @@
 
 == 최근 글
 
+- #link(base + "/posts/2026-12-04-nbframe/")[NbFrame & NbForge (Disulphide and sequence-encoded conformational priors guide nanobody structure prediction)] (2026-12-04)
 - #link(base + "/posts/2026-12-01-monroe/")[Monroe (A Molecular Foundation Model for In-Context Probabilistic Inference)] (2026-12-01)
 - #link(base + "/posts/2026-12-01-tabpfn/")[TabPFN v2 (Accurate predictions on small data with a tabular foundation model)] (2026-12-01)
 - #link(base + "/posts/2026-11-22-pepmlm/")[PepMLM · PepPrCLIP (타깃 서열만으로 결합 펩타이드를 설계하는 두 가지 길)] (2026-11-22)
