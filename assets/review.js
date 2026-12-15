@@ -20,9 +20,17 @@
     document.querySelectorAll("a.ev").forEach((a) => a.addEventListener("click", (e) => {
       const t = document.getElementById(a.dataset.lbTarget); if (!t) return;
       e.preventDefault();
-      const panel = t.querySelector(".panel");
-      if (panel) { const c = panel.cloneNode(true); c.querySelectorAll("[id]").forEach((n) => n.removeAttribute("id")); open(c, a.textContent); return; }
-      const im = t.querySelector("img"); if (im) { const c = new Image(); c.src = im.src; c.alt = im.alt; open(c, im.alt); }
+      /* The id may sit on the code panel, on one line inside it, or on a wrapper around it. */
+      const code = t.closest(".panel, .code") || t.querySelector(".panel, .code");
+      if (code) {
+        t.setAttribute("data-lb-at", "");          /* mark the line the link points at */
+        const c = code.cloneNode(true);
+        t.removeAttribute("data-lb-at");
+        c.querySelectorAll("[id]").forEach((n) => n.removeAttribute("id"));
+        open(c, a.textContent); return;
+      }
+      const im = t.querySelector("img") || (t.closest("figure") || t).querySelector("img");
+      if (im) { const c = new Image(); c.src = im.src; c.alt = im.alt; open(c, im.alt); }
     }));
 
     /* Marker cross-highlighting */

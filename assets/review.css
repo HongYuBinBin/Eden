@@ -128,3 +128,18 @@ article h5 { font-size: 1.25rem; font-weight: 700; margin: 1.6rem 0 .2rem; }
   .rv-fig.fullwidth + .marginnote { margin-top: .4rem; }
   .marginnote.crit-mn { margin-top: .2rem; }
 }
+
+/* cases block under a decoded equation: conditions are HTML text, not math glyphs */
+.decode { width: 55%; }
+.decode .cases { width: fit-content; margin: .9rem 0 .2rem 2.2rem; padding-left: .95rem; border-left: 2.5px solid var(--mk3); }
+.decode .cases table { width: auto; margin: 0; border-collapse: collapse; }
+.decode .cases td { border: none; padding: .3rem 1.2rem .3rem 0; vertical-align: middle; }
+.decode .cases td:last-child { padding-right: 0; font-size: .95em; color: #4a4a46; }
+
+/* the line an evidence link points at, highlighted inside the lightbox */
+.rv-lightbox [data-lb-at] { background: #fff3bf; box-shadow: inset 3px 0 0 var(--mk3); }
+
+@media (prefers-color-scheme: dark) {
+  .rv-lightbox [data-lb-at] { background: rgba(227,164,67,.17); }
+  .decode .cases td:last-child { color: #c9c9c2; }
+}
