@@ -82,9 +82,14 @@ SAbDab \[6\]에서 V#sub[HH] 구조 *1,056개* 를 받아, 기준 나노바디(P
 
 #ev("seq-encode")[인코딩이 특이하다]. 서열이 그 자리에 그 아미노산을 갖고 있으면 feature 값은 *그 hallmark의 log#sub[2]FC 값 자체* 가 되고, 아니면 0이다. 그러니까 로지스틱 회귀가 보는 것은 "있다/없다"가 아니라 "있다면 얼마나 치우친 증거인가"다.
 
-#wide[
-  #html.elem("div", attrs: (class: "decode"))[
-    $ P(#text(fill: C2)[kinked]) = sigma(b + sum_(j=1)^(20) #text(fill: C1)[$w_j$] dot (#text(fill: C3)[$x_j$] - mu_j) / sigma_j ) , wide #text(fill: C3)[$x_j$] = cases(#text(fill: C5)[$log_2 "FC"_j$] & "서열이 위치 " p_j "에 " a_j "를 가지면", 0 & "아니면") $
+#html.elem("div", attrs: (class: "decode"))[
+  $ P(#text(fill: C2)[kinked]) = sigma(b + sum_(j=1)^(20) #text(fill: C1)[$w_j$] dot (#text(fill: C3)[$x_j$] - mu_j) / sigma_j ) $
+
+  #html.elem("div", attrs: (class: "cases"))[
+    #table(columns: 2, stroke: none, align: left,
+      [$#text(fill: C3)[$x_j$] = #text(fill: C5)[$log_2 "FC"_j$]$], [서열이 위치 _p_#sub[j]에 _a_#sub[j]를 가지면],
+      [$#text(fill: C3)[$x_j$] = 0$], [아니면],
+    )
   ]
 ]
 
