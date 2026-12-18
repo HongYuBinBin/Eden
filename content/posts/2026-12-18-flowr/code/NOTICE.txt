@@ -1,0 +1,7 @@
+Source: https://github.com/jule-c/flowr  @ bbb8bfb4e8d8dd16bff1d56a7f96246920e643ba
+
+The repository's README states: "This project is licensed under the MIT License."
+The link in that sentence points to a LICENSE file, but no LICENSE file exists in
+the repository at the commit above (verified with `find . -iname '*licen*'`).
+These copies are kept here only so the line numbers quoted in the review can be
+checked; they are unmodified.
