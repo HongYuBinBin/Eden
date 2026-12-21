@@ -8,6 +8,7 @@
 
 == 최근 글
 
+- #link(base + "/posts/2026-12-21-etap/")[ETAP (Ensemble Prediction of Task Affinity for Efficient Multi-Task Learning)] (2026-12-21)
 - #link(base + "/posts/2026-12-18-flowr/")[FLOWR (Flow Matching for Structure-Aware De Novo, Interaction- and Fragment-Based Ligand Generation)] (2026-12-18)
 - #link(base + "/posts/2026-12-13-forkmerge/")[ForkMerge (Mitigating Negative Transfer in Auxiliary-Task Learning)] (2026-12-13)
 - #link(base + "/posts/2026-12-04-nbframe/")[NbFrame & NbForge (Disulphide and sequence-encoded conformational priors guide nanobody structure prediction)] (2026-12-04)
