@@ -1,0 +1,12 @@
+Source: https://github.com/aronlaszka/ETAP @ 7fa37690255383b20a515c44427106d9d169876f
+
+The repository carries no license file and no license statement (checked 2026-12-21:
+no LICENSE* file; the README names none). These files are therefore NOT copies of
+the repository. Each keeps only the lines the review quotes, at their original line
+numbers, so that the numbers in the review can be checked; every other line is blank.
+
+  chem_affinity.py         <- chemical_scripts/affinity_score_calculation.py
+  ettm1_affinity.py        <- ETTm1_scripts/exp/exp_calculate_affinity.py
+  Baseline_Prediction.py   <- ETAP/Baseline_Prediction.py
+  Residual_Prediction.py   <- ETAP/Residual_Prediction.py
+  group_selection.py       <- ETAP/group_selection.py
